@@ -33,3 +33,13 @@ testen:
 We hebben tijdens het bouwen de hele tijd aan het testen geweest om te zien wat er werkte en wat niet. En we hebben ons design meerdere keren aangepast omdat iets niet mogelijk was of omdat het te moeilijk was. 
 
 
+
+
+
+
+
+leerdoelen:
+
+Ik wou graag iets meer van Javascript begrijpen, en ik nu heb ik iets meer kennis over hoe ik een knop in Java kan maken.
+
+Ik wou graag in het algemeen beter willen leren coderen, en ik begrijp nu grid en flexbox beter en ik kan met media queries werken.
